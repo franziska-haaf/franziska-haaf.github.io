@@ -19,6 +19,7 @@
   --paper: #ffffff;
   --accent: #8f6250;
   --heading-font: Arial, Helvetica, sans-serif;
+  --display-font: "Im Fell Double Pica", Georgia, serif;
   --body-font: "Helvetica Neue", Helvetica, Arial, sans-serif;
   color: var(--ink);
   font-family: var(--body-font);
@@ -77,12 +78,16 @@ img {
 
 .brand-name,
 h1 {
-  font-family: var(--heading-font);
+  font-family: var(--header-font);
   font-size: 30px;
   font-weight: 700;
   letter-spacing: .9px;
   line-height: normal;
-  text-transform: uppercase;
+}
+
+.brand-name{
+  font-size: 60px;
+  font-family: var(--display-font);
 }
 
 .brand-description {
@@ -136,6 +141,8 @@ h1 {
 
 .tab {
   position: relative;
+  display: inline-flex;
+  align-items: center;
   height: 40px;
   padding: 0 32px;
   border: 0;
@@ -146,6 +153,7 @@ h1 {
   font-size: 12px;
   font-weight: 700;
   letter-spacing: .36px;
+  text-decoration: none;
   text-transform: uppercase;
   white-space: nowrap;
 }
@@ -163,7 +171,7 @@ h1 {
   transition: opacity .2s ease, transform .2s ease;
 }
 
-.tab[aria-selected="true"]::after {
+.tab[aria-current="page"]::after {
   opacity: 1;
   transform: scaleX(1);
 }
