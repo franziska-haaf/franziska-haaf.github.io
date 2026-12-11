@@ -1,0 +1,47 @@
+[
+  {
+    "title": "Sleepover",
+    "description": "Oils MDF board, 60 x 35 cm, 2026",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/portfolio/sleepover/sleepover-thumb-600.webp", "width": 600, "height": 348 },
+    "full": [
+      { "src": "./assets/portfolio/sleepover/sleepover-full-1200.webp", "width": 1200 },
+      { "src": "./assets/portfolio/sleepover/sleepover-full-2400.webp", "width": 2400 }
+    ]
+  },
+  {
+    "title": "Title of the painting",
+    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
+    "full": []
+  },
+  {
+    "title": "Title of the painting",
+    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
+    "full": []
+  },
+  {
+    "title": "Title of the painting",
+    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
+    "full": []
+  },
+  {
+    "title": "Title of the painting",
+    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
+    "full": []
+  },
+  {
+    "title": "Title of the painting",
+    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "status": "up for sale",
+    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
+    "full": []
+  }
+]

@@ -480,8 +480,7 @@ figcaption {
 
 .detail-image {
   width: 100%;
-  height: 545px;
-  object-fit: cover;
+  height: auto;
 }
 
 .detail-copy {
@@ -634,10 +633,6 @@ figcaption {
 
   .portfolio-grid {
     grid-template-columns: 1fr;
-  }
-
-  .detail-image {
-    height: min(545px, 70vw);
   }
 
   .about-layout {
