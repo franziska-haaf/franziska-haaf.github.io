@@ -2,6 +2,7 @@ const portfolioOverview = document.querySelector(".portfolio-overview");
 const portfolioDetail = document.querySelector(".portfolio-detail");
 const portfolioGrid = document.querySelector(".portfolio-grid");
 let artworkCards = [];
+let artworks = null;
 const backToOverview = document.querySelector(".back-to-overview");
 
 const detailImage = document.querySelector(".detail-image");
@@ -34,7 +35,7 @@ function showPortfolioDetail(artwork) {
   backToOverview?.focus({ preventScroll: true });
 }
 
-function createArtworkCard(artwork) {
+function createArtworkCard(artwork, index) {
   const card = document.createElement("button");
   card.className = "artwork-card";
   card.type = "button";
@@ -51,20 +52,45 @@ function createArtworkCard(artwork) {
   label.textContent = artwork.title;
 
   card.append(image, label);
-  card.addEventListener("click", () => showPortfolioDetail(artwork));
+  card.addEventListener("click", () => {
+    history.pushState({ portfolioArtwork: index }, "");
+    showPortfolioDetail(artwork);
+  });
   return card;
+}
+
+function syncPortfolioWithHistory() {
+  const index = history.state?.portfolioArtwork;
+  if (index === undefined) {
+    showPortfolioOverview();
+  } else if (artworks) {
+    if (Number.isInteger(index) && artworks[index]) {
+      showPortfolioDetail(artworks[index]);
+    } else {
+      console.error("Could not restore portfolio artwork:", index);
+      showPortfolioOverview();
+    }
+  }
 }
 
 async function loadPortfolio() {
   const response = await fetch("./assets/portfolio/artworks.json");
   if (!response.ok) throw new Error(`Could not load artworks: ${response.status}`);
-  const artworks = await response.json();
+  artworks = await response.json();
   artworkCards = artworks.map(createArtworkCard);
   portfolioGrid.replaceChildren(...artworkCards);
+  if (history.state?.portfolioArtwork !== undefined) syncPortfolioWithHistory();
 }
 
 if (portfolioGrid) {
+  window.addEventListener("popstate", syncPortfolioWithHistory);
   loadPortfolio().catch((error) => console.error(error));
 }
 
-backToOverview?.addEventListener("click", () => showPortfolioOverview());
+backToOverview?.addEventListener("click", () => {
+  if (history.state?.portfolioArtwork !== undefined) {
+    history.back();
+  } else {
+    showPortfolioOverview();
+  }
+});
