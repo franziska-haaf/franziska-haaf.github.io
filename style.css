@@ -479,8 +479,12 @@ figcaption {
 }
 
 .detail-image {
-  width: 100%;
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 75vh;
   height: auto;
+  margin: 0 auto;
 }
 
 .detail-copy {
