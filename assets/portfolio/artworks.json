@@ -20,31 +20,23 @@
     ]
   },
   {
-    "title": "Title of the painting",
-    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "title": "Summer badger",
+    "description": "Oils on gesso board, 25 x 35 cm, 2026",
     "status": "up for sale",
-    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
-    "full": []
+    "thumb": { "src": "./assets/portfolio/summer-badger/summer-badger-thumb-600.webp", "height": 600 },
+    "full": [
+      { "src": "./assets/portfolio/summer-badger/summer-badger-full-1200.webp", "height": 1200 },
+      { "src": "./assets/portfolio/summer-badger/summer-badger-full-2400.webp", "height": 2400 }
+    ]
   },
   {
-    "title": "Title of the painting",
-    "description": "Oils on lorem ipsum, height x width cm, 202x",
+    "title": "Tentacle",
+    "description": "Oils on Arches oil painting paper, 14 x 20 cm, 2026",
     "status": "up for sale",
-    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
-    "full": []
-  },
-  {
-    "title": "Title of the painting",
-    "description": "Oils on lorem ipsum, height x width cm, 202x",
-    "status": "up for sale",
-    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
-    "full": []
-  },
-  {
-    "title": "Title of the painting",
-    "description": "Oils on lorem ipsum, height x width cm, 202x",
-    "status": "up for sale",
-    "thumb": { "src": "./assets/design/portfolio-placeholder.png", "width": 256, "height": 256 },
-    "full": []
+    "thumb": { "src": "./assets/portfolio/tentacle/tentacle-thumb-600.webp", "height": 600 },
+    "full": [
+      { "src": "./assets/portfolio/tentacle/tentacle-full-1200.webp", "height": 1200 },
+      { "src": "./assets/portfolio/tentacle/tentacle-full-2400.webp", "height": 2400 }
+    ]
   }
 ]
