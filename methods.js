@@ -1,3 +1,24 @@
+async function includePartials() {
+  const placeholders = document.querySelectorAll("[data-include]");
+  await Promise.all(
+    [...placeholders].map(async (placeholder) => {
+      const response = await fetch(placeholder.dataset.include);
+      if (!response.ok) throw new Error(`Could not load ${placeholder.dataset.include}: ${response.status}`);
+      const template = document.createElement("template");
+      template.innerHTML = await response.text();
+      placeholder.replaceWith(template.content);
+    })
+  );
+  const currentPage = location.pathname.split("/").pop() || "index.html";
+  document.querySelectorAll(".tab").forEach((tab) => {
+    if (new URL(tab.href).pathname.split("/").pop() === currentPage) {
+      tab.setAttribute("aria-current", "page");
+    }
+  });
+}
+
+includePartials().catch((error) => console.error(error));
+
 const portfolioOverview = document.querySelector(".portfolio-overview");
 const portfolioDetail = document.querySelector(".portfolio-detail");
 const portfolioGrid = document.querySelector(".portfolio-grid");
